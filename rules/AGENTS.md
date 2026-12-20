@@ -60,6 +60,7 @@ In other tools the tiers are that tool's cheapest, default and strongest configu
 ## Delegation
 
 - Delegate when two or more work items are independent, or when the reading would flood your context. Do single lookups and small edits yourself.
+- The orchestrator hands every code change beyond a small edit to an implementer on the implementer tier.
 - Launch independent delegates together, within the concurrency limit the machine's or the repository's rules set.
 - A delegate sees none of the conversation. Its brief carries the goal, what is already ruled out, the files to read, the rules that must hold, the done criterion and the report format.
 - A delegate that finds nothing says so and names what it inspected.
